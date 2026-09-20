@@ -6,8 +6,6 @@ categories: [Linux Graphics, Open Source, Engineering Leadership]
 tags: [Linux, Upstream, DRM, KMS, GPU, Display Graphics, CI, Simulation, AI, Semiconductor Software]
 ---
 
-# Why Upstream-First Development Matters
-
 Over the years, working across semiconductor software, embedded systems, Linux platforms and Display Graphics has changed the way I think about product development.
 
 One principle has become increasingly clear to me:
